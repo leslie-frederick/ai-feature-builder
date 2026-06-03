@@ -1,0 +1,5 @@
+User story:
+As a product manager, I want a pipeline that can take a rough feature request
+and turn it into structured engineering artifacts so that my team can review
+AI-assisted requirements, design ideas, implementation guidance, and test
+coverage before development begins.
